@@ -1,9 +1,9 @@
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 
 import { ZButton } from "@/components/common/ZButton";
 
-import { fadeIn, slideUp } from "@/animations";
+import { slideUp } from "@/animations";
 
 export function HeroContent() {
   const shouldReduceMotion = useReducedMotion();
@@ -22,31 +22,6 @@ export function HeroContent() {
         },
       }}
     >
-      <motion.div
-        variants={fadeIn}
-        className="
-          mb-6
-          inline-flex
-          items-center
-          gap-2
-          rounded-full
-          border
-          border-slate-200
-          bg-white/70
-          px-4
-          py-2
-          text-sm
-          font-medium
-          text-slate-600
-          shadow-sm
-          backdrop-blur-md
-        "
-      >
-        <Sparkles size={16} className="text-primary" />
-
-        <span>Tecnologia para empresas que querem crescer</span>
-      </motion.div>
-
       <motion.h1
         variants={slideUp}
         className="

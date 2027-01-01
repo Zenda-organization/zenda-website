@@ -63,7 +63,7 @@ export function ZFooter() {
 
             <div className="mt-7 space-y-3">
               <a
-                href="mailto:contacto@zenda.ao"
+                href="mailto:zendaorganization@gmail.com"
                 className="
                   flex
                   items-center
@@ -75,7 +75,7 @@ export function ZFooter() {
                 "
               >
                 <Mail size={17} />
-                contacto@zenda.ao
+                zendaorganization@gmail.com
               </a>
 
               <a
@@ -91,7 +91,7 @@ export function ZFooter() {
                 "
               >
                 <Phone size={17} />
-                +244 000 000 000
+                +244 935 371 959
               </a>
 
               <div
@@ -104,7 +104,7 @@ export function ZFooter() {
                 "
               >
                 <MapPin size={17} />
-                Angola
+                Angola | Icolo e Bengo | Calumbo | Zango III
               </div>
             </div>
           </div>

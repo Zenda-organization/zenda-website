@@ -79,7 +79,7 @@ export function ContactInfo() {
           <div>
             <p className="text-xs font-medium text-slate-500">Email</p>
 
-            <p className="mt-1 text-sm font-semibold text-slate-900">contacto@zenda.ao</p>
+            <p className="mt-1 text-sm font-semibold text-slate-900">zendaorganization@gmail.com</p>
           </div>
         </a>
 
@@ -116,7 +116,7 @@ export function ContactInfo() {
           <div>
             <p className="text-xs font-medium text-slate-500">Telefone</p>
 
-            <p className="mt-1 text-sm font-semibold text-slate-900">+244 000 000 000</p>
+            <p className="mt-1 text-sm font-semibold text-slate-900">+244 935 371 959</p>
           </div>
         </a>
 
@@ -140,7 +140,9 @@ export function ContactInfo() {
           <div>
             <p className="text-xs font-medium text-slate-500">Localização</p>
 
-            <p className="mt-1 text-sm font-semibold text-slate-900">Angola</p>
+            <p className="mt-1 text-sm font-semibold text-slate-900">
+              Angola | Icolo e Bengo | Calumbo | Zango III
+            </p>
           </div>
         </div>
       </div>
